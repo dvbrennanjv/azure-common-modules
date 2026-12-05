@@ -44,8 +44,8 @@ variable account_kind {
 }
 
 variable public_access {
-  type        = string
-  default     = "Enabled"
+  type        = bool
+  default     = true
   description = "Network settings for access"
 }
 
