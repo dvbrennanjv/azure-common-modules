@@ -6,4 +6,7 @@ resource "azurerm_storage_account" "storage" {
     account_tier                    = var.tier
     account_replication_type        = var.replication_type
     public_network_access_enabled   = var.public_access
+    allow_nested_items_to_be_public = var.allow_nested_items_to_be_public
+    shared_access_key_enabled       = var.shared_access_key_enabled
+    min_tls_version                 = var.min_tls_version
 }

@@ -45,7 +45,27 @@ variable account_kind {
 
 variable public_access {
   type        = bool
-  default     = true
+  default     = false
   description = "Network settings for access"
 }
+
+variable allow_nested_items_to_be_public {
+  type        = bool
+  default     = false
+  description = "nested items can be read without signing in"
+}
+
+variable shared_access_key_enabled {
+  type        = bool
+  default     = false
+  description = "shared keys enabled"
+}
+
+variable min_tls_version {
+  type        = string
+  default     = "TLS1_2"
+  description = "minimumn TLS version"
+}
+
+
 
