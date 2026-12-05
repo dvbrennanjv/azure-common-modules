@@ -19,6 +19,12 @@ variable location {
   description = "azure resource location"
 }
 
+variable resource_group {
+  type        = string
+  description = "resource group name for placement"
+}
+
+
 variable tier {
   type        = string
   default     = "Standard"
