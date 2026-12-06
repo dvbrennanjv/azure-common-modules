@@ -1,10 +1,15 @@
 resource "azurerm_container_app" "ca" {
-  name                             = "ca-${var.service}-${var.env}${var.index3}"
-  container_app_environment_id     = var.container_app_environment_id
-  resource_group_name              = var.resource_group_name
-  revision_mode                    = var.revision_mode
-  workload_profile_name            = var.workload_profile_name
-  termination_grace_period_seconds = var.termination_grace_period_seconds
+  name                         = "ca-${var.service}-${var.env}${var.index3}"
+  container_app_environment_id = var.container_app_environment_id
+  resource_group_name          = var.resource_group_name
+  revision_mode                = var.revision_mode
+  workload_profile_name        = var.workload_profile_name
+
+
+  template {
+    termination_grace_period_seconds = var.termination_grace_period_seconds
+  }
+
 
   dynamic "identity" {
     for_each = var.identity_type == null ? [] : [1]
