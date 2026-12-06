@@ -1,9 +1,9 @@
 output "id" {
-  value = azurerm_storage_account.storage.id
+  value = azurerm_container_registry.acr.id
 }
 
 output "name" {
-  value = azurerm_storage_account.storage.name
+  value = azurerm_container_registry.acr.name
 }
 
 output "principal_id" {
