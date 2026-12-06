@@ -25,8 +25,8 @@ variable "resource_group_name" {
 }
 
 variable "public_network_access" {
-  type        = bool
-  default     = true
+  type        = string
+  default     = "Enabled"
   description = "Network settings for access"
 }
 
