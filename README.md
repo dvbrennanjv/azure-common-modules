@@ -23,6 +23,6 @@ Resource name abbreviations follow the [Azure Cloud Adoption Framework](https://
 
 An example of these together would be *rg-shared-infra-pr001*   
 
-## Module Tags
+## Module Tags  
 Modules should always be tagged using *git tag -a vX.X -m 'updating module...'* and then *git push origin vX.X*  
----
+
