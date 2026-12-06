@@ -1,5 +1,10 @@
+locals {
+  clean_service = replace(var.service,"-","")
+}
+
+
 resource "azurerm_container_registry" "acr" {
-  name                          = "cr${var.service}${var.env}${var.index3}"
+  name                          = "cr${local.clean_service}${var.env}${var.index3}"
   resource_group_name           = var.resource_group_name
   location                      = var.location
   sku                           = var.sku

@@ -26,7 +26,7 @@ variable "resource_group_name" {
 
 variable "public_network_access_enabled" {
   type        = bool
-  default     = false
+  default     = true
   description = "Network settings for access"
 }
 
@@ -83,13 +83,13 @@ variable "log_analytics_workspace_id" {
 
 variable "profile_name" {
   type        = string
-  default     = null
+  default     = "Consumption"
   description = "Profile name for workload profile."
 }
 
 variable "workload_profile_type" {
   type        = string
-  default     = null
+  default     = "Consumption"
   description = "Workload Profile Type"
 }
 

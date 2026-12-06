@@ -32,7 +32,7 @@ variable "sku" {
 
 variable "public_network_access_enabled" {
   type        = bool
-  default     = false
+  default     = true
   description = "Network settings for access"
 }
 

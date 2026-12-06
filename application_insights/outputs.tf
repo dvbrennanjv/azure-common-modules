@@ -8,5 +8,5 @@ output "connection_string" {
 }
 
 output "name" {
-  value = azurerm_application_insights.appi.ca.name
+  value = azurerm_application_insights.appi.name
 }

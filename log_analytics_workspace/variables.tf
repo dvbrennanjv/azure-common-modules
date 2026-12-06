@@ -24,6 +24,13 @@ variable "resource_group_name" {
   description = "resource group name for placement"
 }
 
+variable daily_quota_gb {
+  type        = number
+  default     = -1
+  description = "Max quota cost cap."
+}
+
+
 variable "sku" {
   type    = string
   default = "PerGB2018"

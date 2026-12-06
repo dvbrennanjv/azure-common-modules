@@ -9,8 +9,8 @@ resource "azurerm_container_app_environment" "cae" {
   workload_profile {
     name                  = var.profile_name
     workload_profile_type = var.workload_profile_type
-    minimum_count         = var.minimum_count == "Consumption" ? null : var.minimum_count
-    maximum_count         = var.maximum_count == "Consumption" ? null : var.maximum_count
+    minimum_count         = var.workload_profile_type == "Consumption" ? null : var.minimum_count
+    maximum_count         = var.workload_profile_type == "Consumption" ? null : var.maximum_count
   }
 
   dynamic "identity" {
