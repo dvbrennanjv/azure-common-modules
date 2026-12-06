@@ -5,12 +5,6 @@ resource "azurerm_container_app" "ca" {
   revision_mode                = var.revision_mode
   workload_profile_name        = var.workload_profile_name
 
-
-  template {
-    termination_grace_period_seconds = var.termination_grace_period_seconds
-  }
-
-
   dynamic "identity" {
     for_each = var.identity_type == null ? [] : [1]
     content {
@@ -50,6 +44,7 @@ resource "azurerm_container_app" "ca" {
   template {
     min_replicas = var.min_replicas
     max_replicas = var.max_replicas
+    termination_grace_period_seconds = var.termination_grace_period_seconds
 
     container {
       name   = coalesce(var.container_name, var.service)
