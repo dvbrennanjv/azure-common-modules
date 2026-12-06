@@ -24,7 +24,7 @@ variable "resource_group_name" {
   description = "resource group name for placement"
 }
 
-variable "public_network_access_enabled" {
+variable "public_network_access" {
   type        = bool
   default     = true
   description = "Network settings for access"

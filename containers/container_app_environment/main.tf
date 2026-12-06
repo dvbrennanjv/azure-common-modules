@@ -2,7 +2,7 @@ resource "azurerm_container_app_environment" "cae" {
   name                          = "cae-${var.service}-${var.env}${var.index3}"
   location                      = var.location
   resource_group_name           = var.resource_group_name
-  public_network_access_enabled = var.public_network_access_enabled
+  public_network_access         = var.public_network_access
   logs_destination              = var.logs_destination
   log_analytics_workspace_id    = var.logs_destination == "log-analytics" ? var.log_analytics_workspace_id : null
 
